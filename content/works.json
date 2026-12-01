@@ -24,6 +24,8 @@
       "documentation": "media/docs/RipplesThatNeverFade_Documentation_TianqiZhang.pdf",
       "documentation_label_en": "Score, instructions, technical setup, the Euktar and fan controller, and sound design notes",
       "documentation_label_zh": "乐谱、演奏说明、技术设置、Euktar 与扇子控制器、声音设计笔记",
+      "credits_en": "Left to Right:\nRui Zhu\nTianqi Zhang\nBaijing Liu\nFeihong Yu",
+      "credits_zh": "从左到右：\n朱芮\n张天琪\n刘柏锦\n喻飞鸿",
       "link": "",
       "featured": false,
       "hidden": false
