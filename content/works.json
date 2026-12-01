@@ -27,7 +27,7 @@
       "credits_en": "Left to Right:\nRui Zhu\nTianqi Zhang\nBaijing Liu\nFeihong Yu",
       "credits_zh": "从左到右：\n朱芮\n张天琪\n刘柏锦\n喻飞鸿",
       "link": "",
-      "featured": false,
+      "featured": true,
       "hidden": false
     },
     {
@@ -55,7 +55,7 @@
       "documentation_label_en": "Spectrum analysis, sound design, the Max/MSP–Ableton control mapping and performance gestures",
       "documentation_label_zh": "频谱分析、声音设计、Max/MSP 与 Ableton 的控制映射、演出手势",
       "link": "",
-      "featured": false,
+      "featured": true,
       "hidden": false
     },
     {
@@ -82,7 +82,7 @@
       "documentation_label_zh": "两个部分的频谱分析、声音素材、Kyma 演奏与手势控制的实时影像系统",
       "link": "",
       "slug": "kai-transmission",
-      "featured": false,
+      "featured": true,
       "hidden": false
     },
     {
