@@ -134,6 +134,27 @@ content:
               - name: venue
                 label: "Venue / 地点"
                 type: string
+          - name: inspiration_en
+            label: "Inspiration (English, optional)"
+            type: text
+            description: "Shown on the work page under the program note. Each new line starts a new paragraph."
+          - name: inspiration_zh
+            label: "创作灵感（中文，可选）"
+            type: text
+            description: "显示在作品详情页的作品说明下面。每换一行就是一个新段落。"
+          - name: documentation
+            label: "Documentation PDF / 作品文档 PDF (optional)"
+            type: file
+            description: "Shown as a download button on the work page. Files over ~4.5 MB must be uploaded to the media/ folder on GitHub directly. 超过约 4.5MB 的文件请直接在 GitHub 的 media/ 文件夹上传。"
+            options:
+              extensions: [pdf]
+          - name: documentation_label_en
+            label: "Documentation description (English, optional)"
+            type: string
+            description: "e.g. Score, technical setup and sound design notes"
+          - name: documentation_label_zh
+            label: "作品文档说明（中文，可选）"
+            type: string
           - name: credits_en
             label: "Credits (English, optional)"
             type: text

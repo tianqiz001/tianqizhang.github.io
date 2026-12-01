@@ -12,7 +12,7 @@
       'nav.work': 'Work', 'nav.about': 'About', 'nav.activity': 'Activity', 'nav.contact': 'Contact',
       'wp.back': '← All work', 'wp.year': 'Year', 'wp.role': 'Role', 'wp.cat': 'Category',
       'wp.media': 'Media', 'wp.note': 'Program note', 'wp.perf': 'Performances & screenings',
-      'wp.credits': 'Credits', 'wp.link': 'More', 'wp.prev': 'Previous', 'wp.next': 'Next',
+      'wp.credits': 'Credits', 'wp.insp': 'Inspiration', 'wp.doc': 'Documentation', 'wp.docDesc': 'Full documentation: score, technical setup, instruments and sound design.', 'wp.dl': 'Download PDF', 'wp.link': 'More', 'wp.prev': 'Previous', 'wp.next': 'Next',
       'wp.missing': 'This work could not be found.', 'wp.error': 'The work list could not be loaded.',
       'openOn': 'Open on', 'media.error': 'This file could not be played. It may be missing or still uploading.',
       'm.audio': 'Audio', 'm.video': 'Video'
@@ -21,7 +21,7 @@
       'nav.work': '作品', 'nav.about': '关于', 'nav.activity': '经历', 'nav.contact': '联系',
       'wp.back': '← 全部作品', 'wp.year': '年份', 'wp.role': '角色', 'wp.cat': '类别',
       'wp.media': '媒介', 'wp.note': '作品说明', 'wp.perf': '演出与放映',
-      'wp.credits': '创作人员', 'wp.link': '链接', 'wp.prev': '上一个', 'wp.next': '下一个',
+      'wp.credits': '创作人员', 'wp.insp': '创作灵感', 'wp.doc': '作品文档', 'wp.docDesc': '完整的作品文档：乐谱、技术设置、乐器与声音设计。', 'wp.dl': '下载 PDF', 'wp.link': '链接', 'wp.prev': '上一个', 'wp.next': '下一个',
       'wp.missing': '没有找到这个作品。', 'wp.error': '作品列表加载失败。',
       'openOn': '在新窗口打开：', 'media.error': '这个文件无法播放，可能是文件缺失或还没有上传成功。',
       'm.audio': '音频', 'm.video': '视频'
@@ -62,7 +62,9 @@
     });
   }
   /* every line break starts a new paragraph */
-  const paras = (s) => String(s || '').trim().split(/\s*\n\s*/).filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join('');
+  /* a paragraph that is wholly a quotation becomes a pull quote */
+  const paras = (s) => String(s || '').trim().split(/\s*\n\s*/).filter(Boolean)
+    .map((p) => /^["“‘「『].*["”’」』]$/.test(p) ? `<blockquote class="wp-quote">${esc(p)}</blockquote>` : `<p>${esc(p)}</p>`).join('');
 
   function parseEmbed(url) {
     if (!url) return null;
@@ -187,16 +189,33 @@
     const note = f(w, 'program_note');
     const perf = (Array.isArray(w.performances) ? w.performances : []).filter((p) => p && (p.date || f(p, 'event') || p.venue));
     const credits = f(w, 'credits');
+    const insp = f(w, 'inspiration');
+    const doc = w.documentation ? mediaUrl(w.documentation) : '';
     let html = '';
-    if (note && desc) html += `<div class="wp-lead">${paras(desc)}</div>`;
+    if (note && desc) html += `<div class="wp-lead">${paras(desc.trim().split(/\s*\n\s*/)[0])}</div>`;   // first paragraph only
     if (note || desc) html += `<section class="wp-sec"><h2 class="label wp-h">${esc(t('wp.note'))}</h2><div class="wp-prose">${paras(note || desc)}</div></section>`;
+    if (insp) html += `<section class="wp-sec"><h2 class="label wp-h">${esc(t('wp.insp'))}</h2><div class="wp-prose wp-plain">${paras(insp)}</div></section>`;
     if (perf.length) {
       html += `<section class="wp-sec"><h2 class="label wp-h">${esc(t('wp.perf'))}</h2><ol class="wp-perf">${perf.map((p) => `
         <li><span class="label wp-date">${esc(p.date || '')}</span>
           <span class="wp-ev"><strong>${esc(f(p, 'event'))}</strong>${p.venue ? `<span>${esc(p.venue)}</span>` : ''}</span></li>`).join('')}</ol></section>`;
     }
     if (credits) html += `<section class="wp-sec"><h2 class="label wp-h">${esc(t('wp.credits'))}</h2><div class="wp-prose wp-credits">${paras(credits)}</div></section>`;
+    if (doc) {
+      html += `<section class="wp-sec"><h2 class="label wp-h">${esc(t('wp.doc'))}</h2>
+        <a class="wp-doc" href="${esc(doc)}" download target="_blank" rel="noopener">
+          <span class="wp-doc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6m-3-3 3 3 3-3"/></svg></span>
+          <span class="wp-doc-txt"><strong>${esc(f(w, 'documentation_label') || t('wp.docDesc'))}</strong><span class="label">${esc(t('wp.dl'))}<span class="wp-doc-size"></span> ↓</span></span>
+        </a></section>`;
+    }
     $('#wpText').innerHTML = html;
+    if (doc) {   // show the file size when the server reports it
+      fetch(doc, { method: 'HEAD' }).then((r) => {
+        const n = +r.headers.get('content-length');
+        const el = $('.wp-doc-size');
+        if (n && el) el.textContent = ` · ${(n / 1048576).toFixed(1)} MB`;
+      }).catch(() => {});
+    }
 
     /* previous / next among visible works, wrapping around */
     const n = works.length;
