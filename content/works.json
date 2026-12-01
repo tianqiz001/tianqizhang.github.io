@@ -1,44 +1,42 @@
 {
   "works": [
     {
-      "featured": false,
-      "hidden": false,
-      "embed_url": "",
-      "audio": "",
-      "video": "media/RipplesThatNeverFade.mp4",
-      "link": "",
       "title_en": "Ripples That Never Fade",
       "title_zh": "涟漪经久不息",
       "category": "electronic",
       "year": "2026",
       "media_type": "video",
+      "audio": "",
+      "video": "media/RipplesThatNeverFade.mp4",
+      "embed_url": "",
       "cover": "media/ripples-cover.jpg",
       "role_en": "Composition · Euktar design & build · SuperCollider",
       "role_zh": "作曲 · Euktar 设计制作 · SuperCollider 编程",
       "description_en": "An interactive electroacoustic composition for laptop ensemble and sensor-based instruments, tracing how a friendship changes, from first meeting to reconnection.",
       "description_zh": "一首为笔记本电脑合奏与传感器乐器而作的交互式电子原声作品，描绘一段友谊从初识到重新靠近的变化。",
       "program_note_en": "“Life is a long journey, and I am fortunate to walk a stretch of it by your side. Human encounters and gatherings are like a sudden breeze, one ripple stirs another, and then another. So, may these ripples continue to spread, on and on, without end.”\nRipples That Never Fade is an interactive electroacoustic composition for laptop ensemble and sensor-based instruments. It explores changes in relationships between friends.\nThe piece begins with a single bell sound, like a small drop falling onto the surface of water. Other performers gradually respond, creating new layers of sound, just as one ripple leads to another. As the music develops, different sounds begin to overlap, move apart, and sometimes conflict. Glitch sounds appear like raindrops hitting the water, creating ripples that disturb the surface.\nThe piece is performed using SuperCollider and two sensor-based devices. One is the Euktar, an electric ukulele that I built with four kinds of sensors. The other is an Arduino Nano 33 IoT board, which uses its built-in six-axis motion sensor to control wind sounds. The sensor data is sent to SuperCollider through OSC, allowing physical movements to change the sounds in real time.\nThe five sections follow different stages of a relationship: first met, the honeymoon, misunderstanding, cold war, and finally reconnection. The final section, Open Space, is not about making promises or finding a perfect ending. It is about choosing to stay, even when words are no longer enough. Through the performers' responses to one another, the piece suggests that relationships do not need to be perfect to last. What matters is the willingness to keep moving forward together.",
-      "program_note_zh": "“人生是一场漫长的旅程，我很幸运能在你身边走过其中一段。人与人的相遇和相聚，就像一阵忽然吹来的风，一圈涟漪激起另一圈，然后又是一圈。愿这些涟漪一直扩散下去，经久不息。”\n《涟漪经久不息》是一首为笔记本电脑合奏与传感器乐器而作的交互式电子原声作品，探讨朋友之间关系的变化。\n作品从一声铃响开始，就像一滴小小的水珠落在水面上。其他演奏者逐渐回应，叠加出新的声音层次，正如一圈涟漪引出另一圈。随着音乐发展，不同的声音开始交叠、分离，有时也会冲突。故障音（glitch）像雨点打在水面上，激起扰动水面的涟漪。\n作品使用 SuperCollider 和两件传感器设备演奏。一件是 Euktar，我自己制作的电子尤克里里，装有四种传感器；另一件是 Arduino Nano 33 IoT 开发板，用它内置的六轴运动传感器控制风声。传感器数据通过 OSC 发送到 SuperCollider，让身体动作实时改变声音。\n五个段落对应一段关系的不同阶段：初识、热恋期、误解、冷战，最后是重新靠近。最后一段「Open Space」不是关于许下承诺或找到完美的结局，而是关于即使言语已经不够，依然选择留下。通过演奏者之间的相互回应，作品想说：关系不需要完美才能长久，重要的是愿意继续一起往前走。",
-      "inspiration_en": "The inspiration for Ripples That Never Fade came from two Chinese actors, Jiang Heng and Li Peien, and a Chinese reality show about friendship.\nOn Jiang's birthday, Li Peien shared a message that used ripples as a metaphor for relationships, and it deeply moved me. It described life as a long journey and how lucky we are to have someone walking beside us. This also reminds me of Albert Camus's idea of solidarity: even though we face life as individuals, we can choose to stand together and support one another. It compared the meeting of two people to a breeze touching the surface of water, creating ripples that continue to spread. The message ended with a wish that these ripples would never fade.\nThe reality show also made me think more deeply about friendship and what matters most in a relationship. I believe that no two people in the world are exactly the same. When two people want to become closer, disagreements and arguments are unavoidable. However, these conflicts can also help us understand each other better if we are willing to see things from the other person's perspective. After going through these experiences, a relationship may not feel as exciting or intense as it once did, but it can become more comfortable and peaceful for both people. This is also why I chose to end the piece with calm and gentle music instead of strong emotions.\nThe guitar is also an important symbol of the relationship between the two actors. I wanted to pay tribute to this connection, so I built a small, portable electronic ukulele called the Euktar and included it in the performance.\nThrough this piece, I wanted to express my thoughts about love, friendship, and the changes in relationships between people. I have also faced difficulties in my own friendships, and watching the reality show inspired this piece. It helped me think more deeply about how people deal with disagreements, understand each other, and maintain meaningful relationships. Even when the excitement of the beginning fades, I believe that understanding and caring for each other can allow a relationship to continue.",
-      "inspiration_zh": "《涟漪经久不息》的灵感来自两位中国演员姜恒和李沛恩，以及一档关于友情的综艺节目。\n在姜恒生日那天，李沛恩发了一段用涟漪比喻人与人关系的话，深深打动了我。它把人生比作一场漫长的旅程，说我们何其幸运，能有人走在身边。这也让我想到加缪关于「团结」的想法：虽然我们都是独自面对人生，但可以选择站在一起、互相支撑。那段话把两个人的相遇比作一阵风拂过水面，激起不断扩散的涟漪，最后祝愿这些涟漪永不消散。\n那档综艺也让我更深地思考友情，以及一段关系里最重要的是什么。我相信世界上没有两个人是完全一样的。两个人想要走得更近时，分歧和争吵在所难免。但如果愿意站在对方的角度看问题，这些冲突也能帮助彼此更了解对方。经历过这些之后，一段关系也许不再像当初那样热烈，却会让两个人都更舒服、更安稳。这也是为什么我选择用平静温柔的音乐、而不是强烈的情绪来结束这首作品。\n吉他也是这两位演员之间关系的重要象征。为了向这份情谊致敬，我做了一把小巧便携的电子尤克里里，取名 Euktar，并把它用在演出里。\n通过这首作品，我想表达自己对爱、友情以及人与人关系变化的思考。我在自己的友情里也遇到过困难，看那档综艺给了我写这首作品的灵感。它让我更深地思考人们怎样面对分歧、理解彼此、维系有意义的关系。即使最初的心动褪去，我相信理解和彼此关心，依然能让一段关系继续下去。",
+      "program_note_zh": "“人生一条长路，有幸你我并肩。人与人的相遇聚合就像是一阵风起，然后一圈涟漪荡起另一圈涟漪，祝你生日快乐，也祝这涟漪经久不息。”\n《涟漪经久不息》是一首为笔记本电脑合奏与传感器乐器而作的交互式电子原声作品，探讨友情的伟大。\n作品从一声铃响开始，就像一滴小小的水珠落在水面上。其他演奏者逐渐回应，叠加出新的声音层次，正如一圈涟漪引出另一圈。随着音乐发展，不同的声音开始交叠、分离，有时也会冲突。故障音（glitch）像雨点打在水面上，激起扰动水面的涟漪。\n作品使用 SuperCollider 和两件传感器设备演奏。一件是 Euktar，我自己制作的电子尤克里里，装有四种传感器；另一件是 Arduino Nano 33 IoT 开发板，用它内置的六轴运动传感器控制风声。传感器数据通过 OSC 发送到 SuperCollider，让身体动作实时改变声音。\n五个段落对应一段关系的不同阶段：初识、热恋、误解、冷战，最后是重新靠近。最后一段「Open Space」不是关于许下承诺或找到完美的结局，而是关于即使言语已经不够，依然选择留下。通过演奏者之间的相互回应，作品想说：关系不需要完美才能长久，重要的是愿意继续一起往前走。",
       "medium_en": "Laptop ensemble with the Euktar, fan controller and SuperCollider",
       "medium_zh": "笔记本电脑合奏，使用 Euktar、扇子控制器与 SuperCollider",
+      "performances": [],
+      "inspiration_en": "The inspiration for Ripples That Never Fade came from two Chinese actors, Jiang Heng and Li Peien, and a Chinese reality show about friendship.\nOn Jiang's birthday, Li Peien shared a message that used ripples as a metaphor for relationships, and it deeply moved me. He described life as a long journey and how lucky we are to have someone walking beside us. This also reminds me of Albert Camus's idea of solidarity: even though we face life as individuals, we can choose to stand together and support one another. It compared the meeting of two people to a breeze touching the surface of water, creating ripples that continue to spread. The message ended with a wish that these ripples would never fade.\nThe reality show also made me think more deeply about friendship and what matters most in a relationship. I believe that no two people in the world are exactly the same. When two people want to become closer, disagreements and arguments are unavoidable. However, these conflicts can also help us understand each other better if we are willing to see things from the other person's perspective. After going through these experiences, a relationship may not feel as exciting or intense as it once did, but it can become more comfortable and peaceful for both people. This is also why I chose to end the piece with calm and gentle music instead of strong emotions.\nThe guitar is also an important symbol of the relationship between the two actors. I wanted to pay tribute to this connection, so I built a small, portable electronic ukulele called the Euktar and included it in the performance.\nThrough this piece, I wanted to express my thoughts about love, friendship, and the changes in relationships between people. I have also faced difficulties in my own friendships, and watching the reality show inspired this piece. It helped me think more deeply about how people deal with disagreements, understand each other, and maintain meaningful relationships. Even when the excitement of the beginning fades, I believe that understanding and caring for each other can allow a relationship to continue.",
+      "inspiration_zh": "《涟漪经久不息》的灵感来自两位江衡和李沛恩，以及《后会友期》。\n在江衡生日那天，李沛恩发了一段用涟漪比喻人与人关系的话，深深打动了我。他把人生比作一场漫长的旅程，说我们何其幸运，能有人走在身边。这又让我想到加缪关于“同谋者”的理念：虽然我们都是独自面对人生，但可以选择站在一起、互相支撑。那段话把两个人的相遇比作一阵风拂过水面，激起不断扩散的涟漪，最后祝愿这些涟漪永不消散，何尝不是对于一段关系最好的期盼呢。\n《后会有期》也让我更深地思考友情，以及一段关系里最重要的是什么。我相信世界上没有两个人是完全一样的。两个人想要彼此更贴近时，分歧和争吵在所难免。但这些冲突也能帮助彼此更了解对方。经历过这些之后，一段关系也许不再像当初那样热烈，却会让两个人都更舒服、更安稳。这也是为什么我选择用平静温柔的音乐、而不是强烈的情绪来结束这首作品。\n吉他也是这两位演员之间关系的重要象征。为了向这份情谊致敬，我做了一把小巧便携的电子尤克里里，取名 Euktar，并把它用在演出里。\n通过这首作品，我想表达自己对爱、友情以及人与人关系变化的思考。我在自己的友情里也遇到过困难，看奖励、纯稚和飞雪带给了我写这首作品的灵感。它让我更深地思考人们怎样面对分歧、理解彼此、维系有意义的关系。即使最初的心动褪去，我相信理解和彼此关心，依然能让一段关系继续下去。",
       "documentation": "media/docs/RipplesThatNeverFade_Documentation_TianqiZhang.pdf",
       "documentation_label_en": "Score, instructions, technical setup, the Euktar and fan controller, and sound design notes",
-      "documentation_label_zh": "乐谱、演奏说明、技术设置、Euktar 与扇子控制器、声音设计笔记"
+      "documentation_label_zh": "乐谱、演奏说明、技术设置、Euktar 与扇子控制器、声音设计笔记",
+      "link": "",
+      "featured": false,
+      "hidden": false
     },
     {
-      "featured": false,
-      "hidden": false,
-      "embed_url": "",
-      "audio": "",
-      "video": "media/Residual_ImDoingWell.mp4",
-      "link": "",
       "title_en": "Residual: I'm Doing Well",
       "title_zh": "Residual：我很好",
       "category": "electronic",
       "year": "2026",
       "media_type": "video",
+      "audio": "",
+      "video": "media/Residual_ImDoingWell.mp4",
+      "embed_url": "",
       "cover": "media/residual-cover.jpg",
       "role_en": "Composition & live performance",
       "role_zh": "作曲与现场演出",
@@ -46,27 +44,27 @@
       "description_zh": "一首用手势控制的现场电子演出作品，关于说出口的和没有说出口的之间的距离。",
       "program_note_en": "‘How are you?’\n‘I'm doing well.’\nA familiar exchange repeated so often that its meaning can become almost automatic. Yet familiarity does not always lead to understanding. Sometimes, the more accustomed we become to someone's words, the less carefully we listen to what might remain beneath them.\nResidual: I'm Doing Well explores the distance between expression and experience, between what is perceived and what remains concealed. Through recognizable bodily sounds and abstract electronic textures, the work considers how unspoken experiences may persist even when they are neither expressed nor recognized.\nPerformed through a gesture-controlled electronic system, the ROLI Airwave, this piece incorporates physical gestures of concealment and revelation. As the performer's hands become visible or obscured to the sensing system, the resulting sounds shift, disappear, and return. These interactions reflect a central question of the work: does the absence of an expression necessarily mean the absence of what it might have expressed? This invites listeners to consider not only what they hear, but also what they may have learned to overlook.\nSometimes, what we fail to perceive has never truly been absent.",
       "program_note_zh": "‘你好吗？’\n‘我很好。’\n一句再熟悉不过的寒暄，重复得太多，意思几乎变成了条件反射。可是熟悉并不总会带来理解。有时候，我们越习惯一个人的话语，就越不会仔细去听那些话底下可能藏着的东西。\n《Residual: I'm Doing Well》探讨表达与经历之间、被感知到的与被隐藏的之间的距离。通过可以辨认的身体声音和抽象的电子音色，作品思考那些没有说出口的经历，即使既没有被表达、也没有被察觉，是否依然存在。\n作品通过手势控制的电子系统 ROLI Airwave 演奏，融入了遮掩与显露的身体动作。当演奏者的手对传感系统变得可见或被遮住时，声音随之变化、消失、再回来。这些互动对应着作品的核心问题：没有表达出来，是否就意味着那份想要表达的东西也不存在？它邀请听众不只思考自己听到了什么，也思考自己可能早已习惯忽略了什么。\n有时候，我们没能察觉的东西，其实从未真正消失。",
-      "inspiration_en": "The inspiration for this piece is based on a personal experience. The last time I heard her say \"I'm doing well,\" I didn't realize it would be the last time. The coughing sounds in this piece reflect that particular period of time.\nAnother inspiration came from the Chinese reality show I Miss You (后会友期), which led me to reflect on the Greek myth of Orpheus and Eurydice. In one interpretation of the myth, Eurydice follows Orpheus through the underworld in silence, concealing her fear and suffering. This made me reflect on how two people can deeply care for each other yet fail to recognize each other's pain. We often try to care for others in the ways we ourselves wish to be cared for, without realizing that their needs may be entirely different from our own. To truly care for someone is not necessarily to understand everything they feel, but to look beyond our own perspectives, to recognize their vulnerability, and to make an effort to understand what remains unspoken.",
-      "inspiration_zh": "这首作品的灵感来自一段个人经历。最后一次听她说「我很好」的时候，我并不知道那会是最后一次。作品里的咳嗽声，对应的就是那一段时间。\n另一个灵感来自综艺节目《后会友期》，它让我想到希腊神话里俄耳甫斯与欧律狄刻的故事。在其中一种解读里，欧律狄刻跟在俄耳甫斯身后穿过冥界，一路沉默，把自己的恐惧和痛苦藏了起来。这让我思考：两个人可以深深在乎彼此，却仍然看不见对方的痛。我们常常用自己希望被关心的方式去关心别人，却没有意识到对方需要的可能完全不同。真正关心一个人，不一定是懂得对方所有的感受，而是愿意跳出自己的视角，看见对方的脆弱，努力去理解那些没有说出口的东西。",
       "medium_en": "Live performance with ROLI Airwave, Max/MSP and Ableton Live",
       "medium_zh": "现场演出，使用 ROLI Airwave、Max/MSP 与 Ableton Live",
+      "performances": [],
+      "inspiration_en": "The inspiration for this piece is based on a personal experience. The last time I heard her say \"I'm doing well,\" I didn't realize it would be the last time. The coughing sounds in this piece reflect that particular period of time.\nAnother inspiration came from the Chinese reality show I Miss You (后会友期), which led me to reflect on the Greek myth of Orpheus and Eurydice. In one interpretation of the myth, Eurydice follows Orpheus through the underworld in silence, concealing her fear and suffering. This made me reflect on how two people can deeply care for each other yet fail to recognize each other's pain. We often try to care for others in the ways we ourselves wish to be cared for, without realizing that their needs may be entirely different from our own. To truly care for someone is not necessarily to understand everything they feel, but to look beyond our own perspectives, to recognize their vulnerability, and to make an effort to understand what remains unspoken.",
+      "inspiration_zh": "这首作品的灵感来自一段个人经历。最后一次听她说「我很好」的时候，我并不知道那会是最后一次。作品里的咳嗽声，对应的就是那一段时间。\n另一个灵感来自综艺节目《后会友期》，它让我想到希腊神话里俄耳甫斯与欧律狄刻的故事。在其中一种解读里，欧律狄刻跟在俄耳甫斯身后穿过冥界，一路沉默，把自己的恐惧和痛苦藏了起来。这让我思考：两个人可以深深在乎彼此，却仍然看不见对方的痛。我们常常用自己希望被关心的方式去关心别人，却没有意识到对方需要的可能完全不同。真正关心一个人，不一定是懂得对方所有的感受，而是愿意跳出自己的视角，看见对方的脆弱，努力去理解那些没有说出口的东西。",
       "documentation": "media/docs/Residual_Documentation_TianqiZhang.pdf",
       "documentation_label_en": "Spectrum analysis, sound design, the Max/MSP–Ableton control mapping and performance gestures",
-      "documentation_label_zh": "频谱分析、声音设计、Max/MSP 与 Ableton 的控制映射、演出手势"
+      "documentation_label_zh": "频谱分析、声音设计、Max/MSP 与 Ableton 的控制映射、演出手势",
+      "link": "",
+      "featured": false,
+      "hidden": false
     },
     {
-      "featured": false,
-      "hidden": false,
-      "embed_url": "",
-      "audio": "media/Kai_PartI_TheTransmission.mp3",
-      "video": "",
-      "link": "",
       "title_en": "Kai · Part I: The Transmission",
       "title_zh": "Kai · 第一部分：传讯",
-      "slug": "kai-transmission",
       "category": "fixedmedia",
       "year": "2026",
       "media_type": "audio",
+      "audio": "media/Kai_PartI_TheTransmission.mp3",
+      "video": "",
+      "embed_url": "",
       "cover": "media/kai-part1-spectrum.jpg",
       "role_en": "Composition",
       "role_zh": "作曲",
@@ -76,9 +74,14 @@
       "program_note_zh": "在进入漫长的休眠之前，飞船上年轻的通讯官 Kai 向地球发出了最后一条讯息。讯息里有对家乡的记忆、对不确定未来的思考，以及找到另一个世界的希望。\n然而，地球收到的声音，已经不是当初发出的那个声音。讯息在穿越太空与技术的过程中，变得破碎、被改变。\n这部作品探讨技术如何改变一个人的身份被听见、被记住的方式。当声音成为一个人存在过的唯一记录，这个人的身份还剩下多少？",
       "medium_en": "Fixed media electroacoustic · 3:54 · Part I of Kai: The Awakening Protocol",
       "medium_zh": "固定媒体电子原声 · 3:54 · 《Kai：觉醒协议》第一部分",
+      "performances": [],
       "documentation": "media/docs/Kai_Documentation_TianqiZhang.pdf",
       "documentation_label_en": "Both parts: spectrum analysis, sound materials, Kyma performance and the gesture-controlled visual system",
-      "documentation_label_zh": "两个部分的频谱分析、声音素材、Kyma 演奏与手势控制的实时影像系统"
+      "documentation_label_zh": "两个部分的频谱分析、声音素材、Kyma 演奏与手势控制的实时影像系统",
+      "link": "",
+      "slug": "kai-transmission",
+      "featured": false,
+      "hidden": false
     },
     {
       "title_en": "Kai · Part II: The Awakening",
@@ -94,8 +97,8 @@
       "role_zh": "现场电子音乐演出",
       "description_en": "Kai is an audiovisual work for eight-channel spatial audio and real-time visuals, created in Kyma and performed through a Wacom tablet as a gestural interface. Grounded in existentialism and absurdism, the work explores memory, identity, and persistence, considering memory not simply as a record of the past but as a process through which personal identity and meaning are continuously reconstructed. Within an uncertain and indifferent world, memory becomes an anchor—unstable and subjective, yet essential to the persistence of the self.\n\nThe work is situated within a speculative narrative surrounding Kai, an eighteen-year-old astronaut who leaves Earth aboard an ark-ship carrying the genetic archive of human civilization. As she travels further into an unknown and increasingly isolated universe, memories of her hometown become one of the few remaining connections between her present existence and her former identity. Rather than functioning solely as narrative material, this fictional framework provides a conceptual structure through which the work examines memory, displacement, and the construction of meaning.\n\nKyma constructs and spatializes the electronic sound environment, while the Wacom tablet provides continuous gestural control over its transformation during performance. The gestural interface shapes the real-time particle-based visual environment, allowing sound and image to evolve together in response to the performer’s actions.\n\nThe sonic materials evoke an imagined reconstruction of Kai’s hometown: the vast snowfields of Yakeshi, movement through its landscape, and the warmth of a familiar tavern containing the people and experiences she once knew. Across the eight-channel space, these materials form an immersive and continuously transforming environment in which fragments of memory can emerge, shift, disperse, and return.",
       "description_zh": "本作品以存在主义与荒谬主义为立论根基，深入探讨了在无限宇宙之中关于记忆、身份认同与坚守的议题。人类的存在本质上与记忆交织在一起；我们常渴望逃离过去，但记忆即便稍纵即逝、甚至充满欺骗性，却依然几乎无法抹去。\nKai是一名年仅18岁的宇航员，正与她的团队一同驶向无尽长夜。她肩负着延续地球文明的希望。3i-Atlas的出现，证实了外星生命的临近。为了应对这一未知文明，世界领袖们默默发射了一艘搭载着地球基因种子库的方舟舰，由四位来自不同背景的宇航员共同护航。\n在这个被孤独与沉寂所定义的宇宙中，正是那些定义了主角 Kai的记忆，将她与这段旅程紧紧羁绊在一起。我们被迫背负着来时路上的沉重回忆，去航向余生。然而，只要这些记忆永存，我们就可以面对未知宇宙那无边无际的荒谬。\n这部作品是对Kai家乡环境的声音设计，使用Kyma和Wacom进行创作及表演。视频中的背景为粒子模拟器，由四种不同的手势控制，全方位模拟了Kai的记忆锚点。行走在小镇牙克石的无尽雪原，奔向一个温暖幸福的小酒馆，那里有她熟知以及热爱的一切……",
-      "featured": true,
-      "hidden": false,
+      "program_note_en": "After a long journey through space, the spaceship's AI discovers a planet where humans may be able to live. It begins the process of waking Kai from hibernation. However, after such a long sleep, returning to consciousness is not easy. The AI must guide Kai through deeply buried memories to help restore Kai's sense of identity.\nKai grew up in Yakis, a snowy northern land filled with stories and legends. One of these legends is the Reindeer King, a mysterious figure connected to courage and bravery. As Kai's memories return, images and sounds from the hometown begin to appear.\nBut Kai's past is also filled with loss. Kai's childhood home was destroyed, and the people who once filled that life are now gone. The AI takes Kai back to the warmest place in these memories: a small tavern where family and friends are still together. Although this place no longer exists in reality, it remains alive in Kai's mind.\nThrough these memories, Kai slowly begins to recover consciousness. The work explores how memory shapes identity, and how the people and places we have lost can remain part of who we are.",
+      "program_note_zh": "经过漫长的太空航行，飞船的 AI 发现了一颗人类或许可以生存的星球，开始唤醒休眠中的 Kai。可是沉睡了这么久，恢复意识并不容易。AI 必须带着 Kai 穿过深埋的记忆，帮助 Kai 找回对自己身份的感知。\nKai 在雅奇斯（Yakis）长大，那是一片充满故事与传说的北方雪原。其中一个传说是驯鹿王，一个与勇气相关的神秘形象。随着 Kai 的记忆慢慢回来，家乡的画面和声音开始浮现。\n但 Kai 的过去也充满失去。童年的家被摧毁了，曾经填满那段生活的人也都不在了。AI 把 Kai 带回记忆里最温暖的地方：一间小酒馆，家人和朋友仍然聚在一起。虽然这个地方在现实中已经不存在，它却依然活在 Kai 的心里。\n借着这些记忆，Kai 慢慢恢复了意识。作品探讨记忆如何塑造身份，以及我们失去的人和地方，如何依然是我们的一部分。",
       "medium_en": "Eight-channel live performance with Wacom tablet, Kyma and live visuals · 7:23 · Part II of Kai: The Awakening Protocol",
       "medium_zh": "八声道现场演出，使用 Wacom 数位板、Kyma 与实时影像 · 7:23 · 《Kai：觉醒协议》第二部分",
       "performances": [
@@ -106,12 +109,12 @@
           "venue": "Seoul, South Korea"
         }
       ],
-      "slug": "kai",
-      "program_note_en": "After a long journey through space, the spaceship's AI discovers a planet where humans may be able to live. It begins the process of waking Kai from hibernation. However, after such a long sleep, returning to consciousness is not easy. The AI must guide Kai through deeply buried memories to help restore Kai's sense of identity.\nKai grew up in Yakis, a snowy northern land filled with stories and legends. One of these legends is the Reindeer King, a mysterious figure connected to courage and bravery. As Kai's memories return, images and sounds from the hometown begin to appear.\nBut Kai's past is also filled with loss. Kai's childhood home was destroyed, and the people who once filled that life are now gone. The AI takes Kai back to the warmest place in these memories: a small tavern where family and friends are still together. Although this place no longer exists in reality, it remains alive in Kai's mind.\nThrough these memories, Kai slowly begins to recover consciousness. The work explores how memory shapes identity, and how the people and places we have lost can remain part of who we are.",
-      "program_note_zh": "经过漫长的太空航行，飞船的 AI 发现了一颗人类或许可以生存的星球，开始唤醒休眠中的 Kai。可是沉睡了这么久，恢复意识并不容易。AI 必须带着 Kai 穿过深埋的记忆，帮助 Kai 找回对自己身份的感知。\nKai 在雅奇斯（Yakis）长大，那是一片充满故事与传说的北方雪原。其中一个传说是驯鹿王，一个与勇气相关的神秘形象。随着 Kai 的记忆慢慢回来，家乡的画面和声音开始浮现。\n但 Kai 的过去也充满失去。童年的家被摧毁了，曾经填满那段生活的人也都不在了。AI 把 Kai 带回记忆里最温暖的地方：一间小酒馆，家人和朋友仍然聚在一起。虽然这个地方在现实中已经不存在，它却依然活在 Kai 的心里。\n借着这些记忆，Kai 慢慢恢复了意识。作品探讨记忆如何塑造身份，以及我们失去的人和地方，如何依然是我们的一部分。",
       "documentation": "media/docs/Kai_Documentation_TianqiZhang.pdf",
       "documentation_label_en": "Both parts: spectrum analysis, sound materials, Kyma performance and the gesture-controlled visual system",
-      "documentation_label_zh": "两个部分的频谱分析、声音素材、Kyma 演奏与手势控制的实时影像系统"
+      "documentation_label_zh": "两个部分的频谱分析、声音素材、Kyma 演奏与手势控制的实时影像系统",
+      "slug": "kai",
+      "featured": true,
+      "hidden": false
     },
     {
       "title_en": "Take it Eazin",
@@ -125,6 +128,7 @@
       "role_zh": "现场电子音乐演出",
       "description_en": "Take It Eazin is a work shaped in Ableton Live with ROLI Seaboard, Piano M, and Airwave, using touch and mid-air gesture to control pitch, timbre, and articulation. Neutone Morpho performs real-time AI timbre transfer: selected drum patterns become vocal textures, while recorded voices move toward string-like timbres. These reciprocal transformations mix the boundaries among percussion, voice, and instrumental sound. A seemingly aimless Seaboard glissando conceals a short poem about absurdity. Each letter is mapped to a pitch, and the resulting sequence is articulated through continuous gliding gestures.\nThe work was conceived during a period of profound anxiety about rapidly developing technology and the uncertainty of our human beings’ future, which gave rise to a fictional story outline. Four astronauts, led by Captain Eazin, leave Earth carrying a genetic archive into deep space, seeking a new opportunity.\nThe title is a phonetic play on take it easy. Faced with an absurd and rapidly changing world, it becomes a way of preserving agency while searching for a new human and artistic identity: we may not be able to stop the transformation, but we can learn to locate ourselves within it. Just take it easy!",
       "description_zh": "《Eazin》是一首实时交互电子音乐live，这首作品是在 Ableton Live中使用乐器ROLI Seaboard与 Airwave创作完成的，实现了对音高、音色以及手势姿态的连续精准控制。这个世界是荒谬的。这里既没有必然的意义，也没有被预承诺的终点。然而，我们依然应该选择前行，即便漫天的星辰让这份希望显得微弱不堪，即便终有一天，我们不得不独行。\n3i/atlas的出现让人类确定了外星文明的存在，各国首脑做好了两手准备，一是先报以友善态度谨慎交流，强化现有军事力量水平。二是秘密派出了一支小队，让他们带着搭载地球基因种子库的方舟舰启航宇宙，寻找新的生机。\n因为时间紧迫，宇宙航行小队注定设备简陋、人员稀少。小队由各国派遣，共四人，一个宇宙方舟。星际航行要求极高，所以纵然是举全球之力，也只能组建一支星舰，带着存有世界希望的DNA种子库航行于无尽宇宙。\nEazin是这支队伍的队长，他被选中是因为他对万事万物都抱有无尽的热爱，且思想极其活跃。在他于地球生活的短短22年里，他广泛地尝试了各种兴趣爱好。这种敏捷的变通能力，超级计算机模拟发现他应对突发事件的反应力以及决策能力处于团队首位。这首作品正是由Eazin队长委托作者创作：人生漫漫长路，若能在途中的某一刻遇见同行之人，本就是一种莫大的幸事。就连漫无目的、枯燥乏味的宇宙流浪，也不失为一种幸事",
+      "performances": [],
       "featured": true,
       "hidden": false
     },
@@ -141,6 +145,7 @@
       "role_zh": "原创配乐",
       "description_en": "A painter struggles to find inspiration for her next work, but soon realizes that there is everyday beauty to portray all around her.",
       "description_zh": "一位画家在为下一幅作品寻找灵感时陷入困境，但她逐渐意识到，日常生活中处处都蕴藏着值得描绘的美。",
+      "performances": [],
       "featured": true,
       "hidden": false
     },
@@ -156,6 +161,7 @@
       "role_zh": "作曲、编曲、制作",
       "description_en": "If one day, I no longer love myself, will you come back and love me? Song for Rainbow Night.",
       "description_zh": "夏日酒吧，身穿彩裙的女孩随着音乐起舞。\n灯光流转，路的尽头那是谁的身影？\n如何才能见到你？如果有一天我不爱自己了，你能不能回来爱我？",
+      "performances": [],
       "link": "https://c6.y.qq.com/base/fcgi-bin/u?__=G1h38bNwqCnf",
       "featured": false,
       "hidden": false
@@ -172,6 +178,7 @@
       "role_zh": "原创配乐",
       "description_en": "A collaborative animated short about companionship, loss, and farewell. The film follows a critically ill cat receiving medical treatment while its owner remains by its side. Over the course of ninety seconds, the story moves from fragile hope toward an intimate final goodbye. I composed the original score to support this emotional transition with sensitivity and restraint.",
       "description_zh": "一部关于陪伴、失去与告别的合作动画短片。影片讲述一只病危的小猫在接受治疗时，主人始终陪伴在它身边。在短短九十秒内，故事从微弱的希望逐渐走向一场私密而沉静的告别。我为影片创作原创配乐，以克制而细腻的方式呈现这一情感转变。",
+      "performances": [],
       "featured": false,
       "hidden": false
     },
@@ -187,6 +194,7 @@
       "role_zh": "原创配乐",
       "description_en": "A collaborative animated short exploring growth, wandering, and belonging. The story follows a seed that develops into a small, fruit-like figure and journeys across mountains, rivers, and distant landscapes in search of a place to call home. After finally finding its ground and taking root, the story returns to its opening image, forming a continuous cycle of departure, discovery, and renewal. I composed the original score to accompany the character’s evolving inner and physical journey.",
       "description_zh": "一部探索成长、漂泊与归属的合作动画短片。故事讲述一颗种子逐渐生长为果实般的小人，随后踏上旅途，走过万水千山，寻找属于自己的栖身之地。当它最终找到归处并扎根生长时，画面重新回到故事的起点，形成一个关于出发、寻找与新生的循环。我为影片创作原创配乐，以声音陪伴角色不断变化的内在感受与外部旅程。",
+      "performances": [],
       "featured": false,
       "hidden": false
     },
@@ -202,6 +210,7 @@
       "role_zh": "作曲编曲",
       "description_en": "An original pop song composed and arranged by invitation for Ocean Jiang and Seeky Li.",
       "description_zh": "受邀为江衡、李沛恩同人企划创作并编曲的原创流行歌曲。",
+      "performances": [],
       "featured": false,
       "hidden": false
     },
@@ -217,6 +226,7 @@
       "role_zh": "原创配乐与部分声音设计",
       "description_en": "This is a relaxing, casual fishing-themed incremental game designed to help you unwind. Join Captain Cat on a journey across fishing grounds around the world, where you can catch fish, gather resources, learn new talents, increase your power, upgrade your skills, and build a collection of treasures. Spend your coins to unlock permanent upgrades across an expansive talent tree. Every voyage promises a full haul—and will leave you shouting, “Just one more run!”",
       "description_zh": "《猫船长与环球渔场》是一款捕鱼主题的增量游戏，休闲、轻松、解压。你将与猫船长一起探索环球渔场，捕获海鱼、收集资源、学习天赋、强化威能、升级技能、收集藏品，并在庞大的天赋树中使用金币解锁永久升级！每次出海都将满载而归，你将振臂高呼“再来一局”！",
+      "performances": [],
       "featured": true,
       "hidden": false
     },
@@ -232,6 +242,7 @@
       "role_zh": "广告配乐",
       "description_en": "Music for a LaCoste commercial. Spliced audio keeps the transitions seamless and locked to the ad's cutting rhythm; Logic's built-in drums support the main melody, and Electric Mint from Session provides the guitar tones.",
       "description_zh": "为 LaCoste 广告创作的音乐。用拼接音频让转场与广告剪辑节奏无缝衔接；鼓组选用 Logic 自带音色来衬托主旋律，吉他音色来自 Session 的 Electric Mint。",
+      "performances": [],
       "featured": false,
       "hidden": false
     },
@@ -247,6 +258,7 @@
       "role_zh": "电影片段重新配乐",
       "description_en": "An original score written for a scene from the film Get Out.",
       "description_zh": "为电影《逃出绝命镇》（Get Out）中的一段片段创作的原创配乐。",
+      "performances": [],
       "featured": true,
       "hidden": false
     },
@@ -262,6 +274,7 @@
       "role_zh": "电影片段重新配乐",
       "description_en": "An original score for a scene from the film Lion. It began as a piano piece and gradually grew into a small ensemble; the instrumentation is modest, but the theme is clear, aiming for a strong sense of story.",
       "description_zh": "为电影《雄狮》（Lion）片段创作的原创配乐。最初只是一首钢琴曲，后来慢慢扩充而成。编制不大，但主题鲜明，是我一直想追求的那种故事感。",
+      "performances": [],
       "featured": false,
       "hidden": false
     },
@@ -277,8 +290,6 @@
       "role_zh": "电子原声 · 固定媒体",
       "description_en": "An electroacoustic reflection on silent love and unseen companionship, woven from granulated recordings of my own voice and the sound of prayer beads bought at Yuelu Mountain.",
       "description_zh": "一首关于沉默的爱与看不见的陪伴的电子原声作品，由我自己声音的粒子化录音和在岳麓山买的佛珠的声音交织而成。",
-      "featured": false,
-      "hidden": false,
       "program_note_en": "I see the Moon is an electroacoustic reflection on silent love and unseen companionship. It begins with a simple thought: the most painful thing in the world is to see the bright moon shining for everyone — but never for me. But to see the moon each night, to live beneath its gentle light, is already a quiet kind of happiness.\nThe piece weaves together recordings of my own voice, transformed through a granulator, and the gentle sound of prayer beads bought at Yuelu Mountain.",
       "program_note_zh": "《I See the Moon》是一首关于沉默的爱与看不见的陪伴的电子原声作品。它从一个简单的念头出发：世界上最痛苦的事，莫过于看见明月照耀着所有人，却唯独不照向我。可是，每个夜晚都能看见月亮，活在它温柔的光下，本身就已经是一种安静的幸福。\n作品把我自己的声音录音经过粒子合成器（granulator）处理后，与在岳麓山买的佛珠轻轻碰撞的声音交织在一起。",
       "medium_en": "Fixed media, quadraphonic",
@@ -290,7 +301,9 @@
           "event_zh": "「Cinema for the Ears」2025 秋季第一场音乐会（首演）",
           "venue": "Ford-Crawford Hall, Jacobs School of Music, Indiana University"
         }
-      ]
+      ],
+      "featured": false,
+      "hidden": false
     },
     {
       "title_en": "New York Times",
@@ -304,6 +317,7 @@
       "role_zh": "短片原创配乐",
       "description_en": "Original score for the short New York Time, written as part of my film scoring studies.",
       "description_zh": "为短片《New York Time》创作的原创配乐，影视配乐专业课程作品。",
+      "performances": [],
       "featured": true,
       "hidden": false
     },
@@ -319,6 +333,7 @@
       "role_zh": "广告配乐",
       "description_en": "Music for a Clos19 commercial, written as part of my film scoring studies.",
       "description_zh": "为 Clos19 广告创作的配乐，影视配乐专业课程作品。",
+      "performances": [],
       "featured": false,
       "hidden": false
     }
